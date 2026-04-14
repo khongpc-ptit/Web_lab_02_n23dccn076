@@ -19,7 +19,7 @@ function App() {
 
         <footer className="footer">
           <div className="footer-content">
-            <p>© 2024 Tech-Mart E-commerce. Designed by Your Name</p>
+            <p>© 2024 Tech-Mart E-commerce. Designed by Phu Cuong</p>
             <div className="socials">
               <span>Facebook</span> | <span>Instagram</span> | <span>Zalo</span>
             </div>
